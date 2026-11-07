@@ -13,3 +13,5 @@ Equation diagrams and interface code are native project source. Historical media
 - **Single & double slit experiment (assets/history/8.jpg)**: Patrick Edwin Moran, 2007, CC BY-SA 3.0. Original image unmodified. https://commons.wikimedia.org/wiki/File:Single_%26_double_slit_experiment.jpg · License: https://creativecommons.org/licenses/by-sa/3.0/
 
 The project MIT license does not replace third-party asset licenses.
+
+- **awesome-design-md documents**: MIT, copyright 2026 VoltAgent. The selected Mintlify and Vercel design analyses and original license are preserved in `docs/design-references`. They are project guidance, not copied brand identities. https://github.com/VoltAgent/awesome-design-md

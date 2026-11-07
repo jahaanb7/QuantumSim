@@ -76,3 +76,9 @@ Additional physics references are linked in the site and explainer. The guide pr
 | `tests/orbitals.test.js` | Physics normalization, nodes, sampling, and scaling checks |
 
 MIT licensed. Copyright © 2026 Jahaan.
+
+## Design system and publishing
+
+Read [DESIGN.md](DESIGN.md) before UI changes. [Research notes](docs/DESIGN_RESEARCH.md) explain the selected external design patterns, Motion animations, and reference attribution.
+
+GitHub Pages publishes this buildless static app from `main` → `/(root)`. Enable that source in repository Settings → Pages. `.nojekyll` prevents Jekyll from processing the source. All assets use relative URLs, including under `/QuantumSim/`. CI checks the static build and physics tests on pushes and pull requests. Reading bookmarks are optional browser-local data, not a mastery score.
